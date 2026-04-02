@@ -16,8 +16,8 @@
     {
       "name": "add-to-photos",
       "title": "Add to Photos",
-      "subtitle": "Add a single image from the clipboard to the Photos library",
-      "description": "Adds a single image from the clipboard to the Photos library. Requires Clipboard.read() to expose a file path (copying inline images from browsers may not work).",
+      "subtitle": "Add clipboard photo to photos app",
+      "description": "Adds a single image from the clipboard to the Photos app",
       "mode": "no-view"
     }
   ],
